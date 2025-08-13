@@ -1,0 +1,22 @@
+directories:
+  stored_csv_xlsx_directory: data/csv_xlsx
+  sqldb_directory: data/sqldb.db
+  uploaded_files_sqldb_directory: data/uploaded_files_sqldb.db
+  stored_csv_xlsx_sqldb_directory: data/csv_xlsx_sqldb.db
+  persist_directory: data/chroma
+
+llm_config:
+  engine: llama-3.3-70b-versatile
+  temperature: 0.0
+  agent_llm_system_role: |
+    Given the following user question, corresponding SQL query, and SQL result, answer the user question.
+    Question: {question}
+    SQL Query: {query}
+    SQL Result: {result}
+    Answer:
+  rag_llm_system_role: |
+    You will receive the user's question along with retrieved context. Use only the provided context to answer.
+
+rag_config:
+  collection_name: titanic_small
+  top_k: 3
