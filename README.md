@@ -1,17 +1,17 @@
-# 🔍 Hybrid Q&A with SQL & RAG
+#  Hybrid Q&A with SQL & RAG
 
 A powerful Python application that combines SQL querying and RAG (Retrieval-Augmented Generation) to provide intelligent answers from CSV datasets and SQLite databases using natural language queries.
 
 ## ✨ Features
 
-- **📁 File Upload**: Upload CSV files and SQLite databases through a web interface
-- **🔍 Natural Language Queries**: Ask questions in plain English
-- **🔄 Hybrid Querying**: Combines SQL and RAG for comprehensive answers
-- **🛡️ SQL Safety**: Blocks destructive operations while allowing read queries
-- **📊 Visual Results**: See SQL queries, table previews, and RAG context
-- **📚 Session Management**: Track query history and export results
-- **⚙️ Configurable**: Customize LLM models, temperature, and RAG settings
-- **🎨 Modern UI**: Beautiful Streamlit interface with responsive design
+- **File Upload**: Upload CSV files and SQLite databases through a web interface
+- **Natural Language Queries**: Ask questions in plain English
+- **Hybrid Querying**: Combines SQL and RAG for comprehensive answers
+- **SQL Safety**: Blocks destructive operations while allowing read queries
+- **Visual Results**: See SQL queries, table previews, and RAG context
+- **Session Management**: Track query history and export results
+- **Configurable**: Customize LLM models, temperature, and RAG settings
+- **Modern UI**: Beautiful Streamlit interface with responsive design
 
 ## 🚀 Quick Start
 
@@ -78,10 +78,10 @@ The application will open in your browser at `http://localhost:8501`
 ### Understanding Results
 
 Each query returns:
-- **🔧 Generated SQL**: The SQL query that was executed
-- **📊 Data Preview**: Table format of the results
-- **🔍 RAG Context**: Additional context from similar data
-- **💡 Answer**: Natural language explanation of the results
+- **Generated SQL**: The SQL query that was executed
+- **Data Preview**: Table format of the results
+- **RAG Context**: Additional context from similar data
+- **Answer**: Natural language explanation of the results
 
 ## ⚙️ Configuration
 
@@ -117,7 +117,7 @@ Edit `app_config.yml` to customize:
 └─────────────────┘    └─────────────────┘    └─────────────────┘
 ```
 
-## 🔧 Advanced Usage
+## Advanced Usage
 
 ### Command Line Interface
 
@@ -157,14 +157,14 @@ Table: orders
  - status (TEXT)
 ```
 
-## 🛡️ Security Features
+## Security Features
 
 - **SQL Injection Protection**: All queries are validated
 - **Destructive Operation Blocking**: DROP, DELETE, UPDATE, etc. are blocked
 - **Read-Only by Default**: Only SELECT and PRAGMA operations allowed
 - **Environment Variables**: API keys stored securely in `.env` files
 
-## 📊 Example Queries
+## Example Queries
 
 ### Business Intelligence
 - "What's our monthly revenue trend?"
@@ -225,18 +225,18 @@ streamlit run streamlit_app.py
 4. Add tests if applicable
 5. Submit a pull request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - [Streamlit](https://streamlit.io/) for the web framework
 - [Groq](https://groq.com/) for the LLM API
 - [ChromaDB](https://www.trychroma.com/) for vector storage
 - [SQLite](https://www.sqlite.org/) for database management
 
-## 📞 Support
+## Support
 
 For issues and questions:
 1. Check the troubleshooting section
