@@ -1,0 +1,16 @@
+id,customer_id,product_name,amount,status,order_date
+1,1,Laptop,1299.99,completed,2023-01-20
+2,2,Smartphone,899.99,completed,2023-02-25
+3,3,Tablet,599.99,pending,2023-03-15
+4,4,Headphones,199.99,completed,2023-04-10
+5,5,Monitor,349.99,shipped,2023-05-18
+6,6,Keyboard,89.99,completed,2023-06-22
+7,7,Mouse,49.99,completed,2023-07-25
+8,8,Webcam,129.99,pending,2023-08-05
+9,9,Microphone,179.99,shipped,2023-09-20
+10,10,Speaker,299.99,completed,2023-10-12
+11,1,USB Drive,29.99,completed,2023-11-05
+12,3,External HDD,159.99,shipped,2023-11-15
+13,5,Wireless Mouse,79.99,completed,2023-11-20
+14,7,Bluetooth Speaker,149.99,pending,2023-11-25
+15,9,Gaming Headset,199.99,completed,2023-11-30

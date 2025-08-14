@@ -1,0 +1,11 @@
+id,name,email,city,country,created_at
+1,John Smith,john.smith@email.com,New York,USA,2023-01-15
+2,Sarah Johnson,sarah.j@email.com,London,UK,2023-02-20
+3,Mike Chen,mike.chen@email.com,San Francisco,USA,2023-03-10
+4,Emma Wilson,emma.w@email.com,Paris,France,2023-04-05
+5,David Brown,david.b@email.com,Toronto,Canada,2023-05-12
+6,Lisa Garcia,lisa.g@email.com,Mexico City,Mexico,2023-06-18
+7,Alex Kim,alex.kim@email.com,Seoul,South Korea,2023-07-22
+8,Sophie Martin,sophie.m@email.com,Berlin,Germany,2023-08-30
+9,James Lee,james.lee@email.com,Sydney,Australia,2023-09-14
+10,Maria Silva,maria.s@email.com,São Paulo,Brazil,2023-10-08
